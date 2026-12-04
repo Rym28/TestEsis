@@ -12,5 +12,5 @@ jobs:
       - name: Print goodbye
         run: echo "Done - Bye"
       - name: Print Good job
-        run: echo "good jobb
+        run: echo "good jobb"
         
